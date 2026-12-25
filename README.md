@@ -93,6 +93,7 @@ Divided by population, the picture changes. The county averages 85 EMS calls per
 ## Method
 
 ```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 260, "minNodeWidth": 50, "rankSpacing": 30, "nodeSpacing": 30, "diagramPadding": 10}}}%%
 flowchart LR
     A["Kaggle: 911.csv<br/>663,522 records"] --> B["Clean<br/>duplicates, other counties,<br/>no municipality"]
     B --> C["649,457 dispatches"]
@@ -101,6 +102,8 @@ flowchart LR
     C --> F["Clock change and 2020<br/>against the same weeks<br/>of 2016-2019"]
     G["Census Bureau<br/>boundaries, population"] --> H["Where<br/>points in the county,<br/>calls per resident"]
     C --> H
+    D & E & F & H ~~~ pad["...................."]:::pad
+    classDef pad fill:none,stroke:none,color:transparent
 ```
 
 - **Rates, not counts.** Every comparison divides by the number of hours, weekdays or days it covers, so that a period with more Mondays or a longer month does not look busier.
