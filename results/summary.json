@@ -1,0 +1,235 @@
+{
+  "fire_alarm_share": 0.381,
+  "records": {
+    "raw": 663522,
+    "duplicates": 240,
+    "neighbouring_counties": 13532,
+    "no_municipality": 293,
+    "analysed": 649457
+  },
+  "gaps": {
+    "count": 10,
+    "longest_hours": 13.1,
+    "longest_day": "1 May 2016"
+  },
+  "incidents": {
+    "count": 604172,
+    "extra_records": 45285,
+    "crashes_with_several_categories": 0.1
+  },
+  "coordinates": {
+    "outside_county": 10517,
+    "at_fallback": 1172,
+    "mappable": 637768,
+    "in_named_municipality": 0.941,
+    "top25_points_share": 0.099
+  },
+  "per_day": 391,
+  "shares": {
+    "EMS": 0.494,
+    "Traffic": 0.355,
+    "Fire": 0.151
+  },
+  "rhythm": {
+    "ems_peak_hour": 10,
+    "ems_peak": 12.4,
+    "ems_low_hour": 4,
+    "ems_low": 3.4,
+    "ems_midnight_weekday": 4.5,
+    "ems_midnight_weekend": 5.8,
+    "traffic_peak_hour": 17,
+    "traffic_peak": 13.9,
+    "traffic_morning_hour": 8,
+    "traffic_morning": 10.1,
+    "traffic_weekend_peak": 7.8,
+    "traffic_friday_15": 14.0,
+    "traffic_mon_thu_15": 11.7,
+    "fire_peak": 4.0,
+    "fire_low": 0.8
+  },
+  "events": [
+    {
+      "day": "Fri 2 Mar 2018",
+      "event": "Nor'easter (wind)",
+      "calls": 2156,
+      "typical": 394,
+      "ratio": 5.5,
+      "main types": "road obstruction (643), vehicle accident (515), electrical fire outside (237)"
+    },
+    {
+      "day": "Wed 3 Jun 2020",
+      "event": "Derecho (thunderstorm winds)",
+      "calls": 1368,
+      "typical": 329,
+      "ratio": 4.2,
+      "main types": "road obstruction (477), electrical fire outside (206), vehicle accident (144)"
+    },
+    {
+      "day": "Thu 15 Nov 2018",
+      "event": "Early-season snowstorm",
+      "calls": 1619,
+      "typical": 422,
+      "ratio": 3.8,
+      "main types": "disabled vehicle (801), vehicle accident (475), hazardous road conditions (41)"
+    },
+    {
+      "day": "Wed 7 Mar 2018",
+      "event": "Second nor'easter (snow)",
+      "calls": 913,
+      "typical": 392,
+      "ratio": 2.3,
+      "main types": "disabled vehicle (278), vehicle accident (181), road obstruction (117)"
+    },
+    {
+      "day": "Sat 23 Jan 2016",
+      "event": "Blizzard",
+      "calls": 871,
+      "typical": 409,
+      "ratio": 2.1,
+      "main types": "disabled vehicle (465), fire special service (102), vehicle accident (46)"
+    }
+  ],
+  "days_over_double": 6,
+  "snow_day": {
+    "hour_11": 35,
+    "hour_12": 217
+  },
+  "seasons": {
+    "EMS": {
+      "low_month": "April",
+      "low": 190,
+      "high_month": "October",
+      "high": 197,
+      "swing": 0.038
+    },
+    "Traffic": {
+      "low_month": "April",
+      "low": 125,
+      "high_month": "November",
+      "high": 156,
+      "swing": 0.249
+    },
+    "Fire": {
+      "low_month": "April",
+      "low": 55,
+      "high_month": "July",
+      "high": 63,
+      "swing": 0.149
+    }
+  },
+  "years": {
+    "table": {
+      "2016": {
+        "EMS": 68472.0,
+        "Traffic": 49585.0,
+        "Fire": 21233.0,
+        "Population": 819791.0,
+        "EMS per 1,000 residents": 83.5
+      },
+      "2017": {
+        "EMS": 69457.0,
+        "Traffic": 47843.0,
+        "Fire": 20203.0,
+        "Population": 824303.0,
+        "EMS per 1,000 residents": 84.3
+      },
+      "2018": {
+        "EMS": 70960.0,
+        "Traffic": 54668.0,
+        "Fire": 22716.0,
+        "Population": 826924.0,
+        "EMS per 1,000 residents": 85.8
+      },
+      "2019": {
+        "EMS": 73178.0,
+        "Traffic": 50766.0,
+        "Fire": 21887.0,
+        "Population": 830915.0,
+        "EMS per 1,000 residents": 88.1
+      }
+    },
+    "ems_growth": 0.069,
+    "population_growth": 0.014
+  },
+  "clock_change": {
+    "dates": [
+      "2016-11-06",
+      "2017-11-05",
+      "2018-11-04",
+      "2019-11-03"
+    ],
+    "evening_change": 0.2,
+    "morning_change": -0.154,
+    "whole_day_change": -0.013,
+    "evening_up_years": 3,
+    "morning_down_years": 4,
+    "evening_range": [
+      0.144,
+      0.219
+    ],
+    "morning_range": [
+      -0.202,
+      -0.085
+    ]
+  },
+  "lockdown": {
+    "six_weeks_change": {
+      "EMS": -0.134,
+      "Traffic": -0.575,
+      "Fire": -0.135
+    },
+    "traffic_lowest_week": 0.327,
+    "traffic_last_week": 0.797,
+    "ems_last_week": 0.926
+  },
+  "expressways": {
+    "share_of_traffic": 0.113
+  },
+  "per_resident": {
+    "county": 85.4,
+    "large_municipalities": 32,
+    "top": [
+      {
+        "name": "Pottstown",
+        "rate": 165.4,
+        "population": 22655
+      },
+      {
+        "name": "Norristown",
+        "rate": 154.8,
+        "population": 34420
+      },
+      {
+        "name": "East Norriton",
+        "rate": 130.4,
+        "population": 14009
+      }
+    ],
+    "bottom": [
+      {
+        "name": "Skippack",
+        "rate": 53.5,
+        "population": 14497
+      },
+      {
+        "name": "New Hanover",
+        "rate": 37.2,
+        "population": 12950
+      }
+    ],
+    "highest_small": {
+      "name": "Telford",
+      "rate": 205.8,
+      "population": 2667
+    },
+    "top_to_bottom": 4.4
+  },
+  "busiest_address": {
+    "municipality": "Lower Providence",
+    "calls": 7111,
+    "types": {
+      "medical alert alarm": 2073,
+      "fall victim": 1427
+    }
+  }
+}

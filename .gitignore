@@ -1,1 +1,21 @@
-911.csv
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+build/
+*.egg-info/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Downloaded data: fetched from the sources by the notebook and checked against SHA-256
+data/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
